@@ -13,3 +13,9 @@ CONDA_ENV_TYPE -> service
 CONDA_ENV_SLUG -> <slug for the CONDA env (ex: generalml_p37_cpu_v1)
 JOB_RUN_ENTRYPOINT -> <the name of py file to start the job run (ex: test_drift_analysis.py)>
 ```
+In the repository you'll find two python files that can be used to create a complete working example:
+* test_drift_analysis.py (the main)
+* drift_analysis.py (with all the functions)
+
+The example expect two csv files (ref, new dataset) in the bucket drift_input and produces a repost (csv) in drift_output.
+You need to pack the two files in atar.gz (see above).
