@@ -6,7 +6,7 @@ ls *.py |tar -czvf drift.tar.gz -T -
 ```
 The tar.gz file will be uploaded as Job artifact.
 
-When we create the JOB we need to specify the following custom environment variables:
+When we create the JOB, we need to specify the following custom environment variables:
 
 ```
 CONDA_ENV_TYPE -> service
