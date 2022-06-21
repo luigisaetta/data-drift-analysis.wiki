@@ -33,6 +33,7 @@ For every column where it has identified signs of drift it is reported:
 * the column type (categorical, ..)
 * the value computed for the p_value
 * the value used in the tests for the threshold
+
 If the column is numerical, I have added some statistics:
 * mean, dev. standard, min, perc, max; As computed by df.describe()
 * The Wasserstein distance 
