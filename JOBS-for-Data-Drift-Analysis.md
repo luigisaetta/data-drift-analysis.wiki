@@ -20,4 +20,4 @@ In the repository you'll find two python files that can be used to create a comp
 The example expect two csv files (ref, new dataset) in the bucket drift_input and produces a repost (csv) in drift_output.
 You need to pack the two files in atar.gz (see above).
 
-In the [Notebook](https://github.com/luigisaetta/data-drift-analysis/blob/main/launch_job_data_drift.ipynb) we show how to define, create and run a JOB from a Notebook, using ADS.
+In the [Notebook](https://github.com/luigisaetta/data-drift-analysis/blob/main/launch_job_data_drift.ipynb) we show how to define, create and run a JOB (for Drift Analysis) from a Notebook, using ADS.
