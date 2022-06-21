@@ -1,7 +1,11 @@
+Since our Python code will be divided in more than one .py file, we need to create a tar.gz file containing all py files.
+
 This command can be used to pack all the needed py files in a tar.gz file, that will be used to create the JOB:
 ```
 ls *.py |tar -czvf drift.tar.gz -T -
 ```
+The tar.gz file will be uploaded as Job artifact.
+
 When we create the JOB we need to specify the following custom environment variables:
 
 ```
