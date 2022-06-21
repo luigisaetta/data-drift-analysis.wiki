@@ -6,4 +6,6 @@ When we create the JOB we need to specify the following custom environment varia
 
 ```
 CONDA_ENV_TYPE -> service
+CONDA_ENV_SLUG -> <slug for the CONDA env (ex: generalml_p37_cpu_v1)
+JOB_RUN_ENTRYPOINT -> <the name of py file to start the job run>
 ```
