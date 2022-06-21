@@ -1,4 +1,4 @@
-The call to the function identify_data_drift produce as result an array of objects, like this one:
+The call to the function identify_data_drift() produce as result an array of objects, like this one:
 
 ```
 [{'Column': 'Age',
