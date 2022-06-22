@@ -7,5 +7,6 @@ I have tested it in the following environments:
 As of now, the core doesn't depend on ADS. ADS library could be used, for example, to read dataset from Object Storage.
 
 Upgrade to ADS 2.5.10
-
+```
 python3 -m pip install oracle-ads[all-optional]==2.5.10
+```
