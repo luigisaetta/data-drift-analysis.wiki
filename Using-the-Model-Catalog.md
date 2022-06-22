@@ -4,4 +4,20 @@ You can save the model, together with a set of metadata, using ADS code. The bes
 
 For Data Drift Analysis, you should save, in a safe place, the dataset that has been used for the training of the model (dataset that has been splitted in tran/validation/test). We're calling it as the "reference dataset".
 
-If this dataset has been stored in a bucket of the Object Storage, it is identified by a url like: oci://drift_input@frqap2zhtzbe/reference.csv
+If this dataset has been stored in a bucket of the Object Storage, it is identified by a url like: 
+```
+oci://drift_input@frqap2zhtzbe/reference.csv
+```
+One idea, that I have explored in this repository is to save this url as a custom metadata, together with the Model.
+
+I have used as KEY:
+```
+"reference dataset"
+```
+in the section
+```
+Model Taxonomy -> Custom model attributes
+```
+
+The function get_reference_dataset_url() take as input the model OCID and returns the value of the url.
+
