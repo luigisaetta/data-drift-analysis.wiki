@@ -12,7 +12,7 @@ python3 -m pip install oracle-ads[all-optional]==2.5.10
 ```
 
 **Workaround** needed:
-If you upgrade ADS to 2.5.10 there is only one workaround needed: the upgrade of onnxconverter-common
+If you upgrade ADS to 2.5.10 there is only one workaround needed: the upgrade of the library onnxconverter-common
 ```
 pip install -U onnxconverter-common
 ```
