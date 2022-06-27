@@ -28,7 +28,7 @@ The call to the function identify_data_drift() produce as result an array of obj
   'was_distance_norm': 0.185,
   'delta_mean_norm': 0.185}]
 ```
-For every column where it has identified signs of drift it is reported:
+For every column where it has identified signs of drift, it is reported:
 * the column name
 * the column type (categorical, ..)
 * the value computed for the p_value
